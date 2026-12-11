@@ -16,7 +16,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: not_found
 license: CFI-OAAL-1.0
 content_sha256: ffda17a21405d6a3491fdfb012821f07b6bcd2e38810c6823c1d1ab7b713650b
 canonical: 28943-ai-in-the-boardroom-accountability-arrives-ahead-of-the-rulebook.json
