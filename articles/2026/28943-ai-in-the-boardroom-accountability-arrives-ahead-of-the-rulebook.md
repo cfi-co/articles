@@ -16,7 +16,9 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: not_found
+wayback_status: archived
+wayback_first_snapshot: 20261211040110
+wayback_snapshot_url: "http://web.archive.org/web/20261211040110/https://cfi.co/northamerica/2026/12/ai-in-the-boardroom-accountability-arrives-ahead-of-the-rulebook/"
 license: CFI-OAAL-1.0
 content_sha256: ffda17a21405d6a3491fdfb012821f07b6bcd2e38810c6823c1d1ab7b713650b
 canonical: 28943-ai-in-the-boardroom-accountability-arrives-ahead-of-the-rulebook.json
