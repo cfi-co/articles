@@ -17,7 +17,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: submitted_pending
 license: CFI-OAAL-1.0
 content_sha256: 0f7261f1149f43a77f48a1d863004db35d1e990df3bdd078fb0f4fe1b0d4b277
 canonical: 28949-amy-chung-leading-transformation-through-sustainability-innovation.json
