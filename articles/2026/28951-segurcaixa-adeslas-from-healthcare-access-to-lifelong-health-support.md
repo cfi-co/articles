@@ -18,7 +18,9 @@ correction_status: revised
 correction_class: factual_correction
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: not_found
+wayback_status: archived
+wayback_first_snapshot: 20261215040038
+wayback_snapshot_url: "http://web.archive.org/web/20261215040038/https://cfi.co/europe/2026/12/segurcaixa-adeslas-from-healthcare-access-to-lifelong-health-support/"
 license: CFI-OAAL-1.0
 content_sha256: f26f8677efc4a57058c85b8698fbfa88b3df1b40ecbd922fb2a0805640c59db5
 canonical: 28951-segurcaixa-adeslas-from-healthcare-access-to-lifelong-health-support.json
