@@ -17,7 +17,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: submitted_pending
 license: CFI-OAAL-1.0
 content_sha256: a0104b48f2a9445cb13ab7968eefda92594e1ae210c4a69fe1999bb839c0e0ef
 canonical: 28954-unlocking-easier-beginnings-unionbank-simplifies-the-digital-banking-journey.json
