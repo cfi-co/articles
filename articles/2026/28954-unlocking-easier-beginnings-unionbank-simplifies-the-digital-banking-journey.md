@@ -17,7 +17,9 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: submitted_pending
+wayback_status: archived
+wayback_first_snapshot: 20261216040013
+wayback_snapshot_url: "http://web.archive.org/web/20261216040013/https://cfi.co/banking/2026/12/unlocking-easier-beginnings-unionbank-simplifies-the-digital-banking-journey/"
 license: CFI-OAAL-1.0
 content_sha256: a0104b48f2a9445cb13ab7968eefda92594e1ae210c4a69fe1999bb839c0e0ef
 canonical: 28954-unlocking-easier-beginnings-unionbank-simplifies-the-digital-banking-journey.json
