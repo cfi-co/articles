@@ -16,7 +16,7 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: pending_check
+wayback_status: submitted_pending
 license: CFI-OAAL-1.0
 content_sha256: fb15ed27bee60c6b3c84069ee5951825ac7a843c77bcc9c6be97da9029547222
 canonical: 28958-the-global-gaming-industry-more-money-fewer-games.json
