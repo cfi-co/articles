@@ -16,7 +16,9 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: submitted_pending
+wayback_status: archived
+wayback_first_snapshot: 20261224040014
+wayback_snapshot_url: "http://web.archive.org/web/20261224040014/https://cfi.co/technology/2026/12/the-global-gaming-industry-more-money-fewer-games/"
 license: CFI-OAAL-1.0
 content_sha256: fb15ed27bee60c6b3c84069ee5951825ac7a843c77bcc9c6be97da9029547222
 canonical: 28958-the-global-gaming-industry-more-money-fewer-games.json
