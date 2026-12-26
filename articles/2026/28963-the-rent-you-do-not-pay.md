@@ -16,7 +16,9 @@ historical_status: current_at_publication
 correction_status: none
 archive_policy: no_delete
 provenance_layer: github_versioned
-wayback_status: not_found
+wayback_status: archived
+wayback_first_snapshot: 20261225040105
+wayback_snapshot_url: "http://web.archive.org/web/20261225040105/https://cfi.co/europe/2026/12/the-rent-you-do-not-pay/"
 license: CFI-OAAL-1.0
 content_sha256: 83dc29d9765bbaff04c5c790a81f1e45c0a3940072e5e66d22d2ae5fc59d2370
 canonical: 28963-the-rent-you-do-not-pay.json
